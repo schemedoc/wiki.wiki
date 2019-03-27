@@ -1,0 +1,19 @@
+# Documentation sources
+
+## First-hand sources
+
+RnRS standards -- TeX markup parser in progress under this schemedoc github organization
+
+SRFI documents -- official S-expression-based metadata format/API planning in progress on [srfi-discuss mailing list](https://srfi-email.schemers.org/srfi-discuss). The [SRFI Explorations](https://github.com/srfi-explorations/) GitHub organization has code to support things hashed out on the mailing list.
+
+Implementations -- Ideally write an SRFI to specify a common documentation/metadata dump format for Scheme implementations. Would have to find a format that's as easy as possible for existing implementations. Ideally S-expression-based for easiest parsing, but whatever gets the most implementors on board is best.
+
+Libraries -- No proposals for aggregating library documentation yet. Would be very useful. Ideas?
+
+## Second-hand sources
+
+The Akku.scm package manager has a huge S-expression file listing exports and dependencies for all its packages: https://archive.akkuscm.org/archive/metadata.scm.xz Includes all [snow-fort](http://snow-fort.org/) packages.
+
+[Vonuvoli Scheme's documentation directory](https://github.com/volution/vonuvoli-scheme/tree/development/documentation) has a great R7RS translation with S-expression metadata.
+
+The chez-srfi package provides most SRFIs -- cross-validate the exported symbols and arg lists with other sources.
