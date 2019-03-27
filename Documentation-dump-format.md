@@ -1,0 +1,3 @@
+I started a list of the native documentation format of each Scheme implemenetation on the practical-scheme.net wiki: http://practical-scheme.net/wiliki/schemexref.cgi?Concept%3ADocumentationFormat
+
+Texinfo seems like the most popular source format so far. So if we specify an SRFI with a common documentation dump target format for all implementations, it should be something that Texinfo is easy to convert into...
