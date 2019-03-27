@@ -12,6 +12,8 @@ Libraries -- No proposals for aggregating library documentation yet. Would be ve
 
 ## Second-hand sources
 
+[SchemeCrossReference](http://practical-scheme.net/wiliki/schemexref.cgi) wiki at practical-scheme.net collects a lot of metadata manually
+
 The Akku.scm package manager has a huge S-expression file listing exports and dependencies for all its packages: https://archive.akkuscm.org/archive/metadata.scm.xz Includes all [snow-fort](http://snow-fort.org/) packages.
 
 [Vonuvoli Scheme's documentation directory](https://github.com/volution/vonuvoli-scheme/tree/development/documentation) has a great R7RS translation with S-expression metadata.
