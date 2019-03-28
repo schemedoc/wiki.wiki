@@ -18,4 +18,4 @@ The [Akku.scm](https://akkuscm.org/) package manager has a huge S-expression fil
 
 [Vonuvoli Scheme's documentation directory](https://github.com/volution/vonuvoli-scheme/tree/development/documentation) has a great R7RS translation with S-expression metadata.
 
-The chez-srfi package provides most SRFIs -- cross-validate the exported symbols and arg lists with other sources.
+The [chez-srfi](https://akkuscm.org/packages/chez-srfi/) package provides most SRFIs -- cross-validate the exported symbols and arg lists with other sources.
