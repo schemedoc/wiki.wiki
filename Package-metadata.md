@@ -48,7 +48,28 @@ Does not have a global package index (yet?). Instead, any supported public provi
 
 http://ravensc.com/
 
-## snow-fort
+## snow (Scheme Now)
+
+http://snow.iro.umontreal.ca/?tab=Packages
+
+    (package*
+     base64/v1.0.1
+     (provide:
+      (define (base64-substring->u8vector str start end))
+      (define (base64-string->u8vector str))
+      (define* (subu8vector->base64-string u8vect start end (width _)))
+      (define* (u8vector->base64-string u8vect (width _))))
+     (maintainer: "Scheme Now! <snow at iro.umontreal.ca>")
+     (author: "Marc Feeley <feeley at iro.umontreal.ca>")
+     (homepage: "http://snow.iro.umontreal.ca")
+     (description: "Base64 encoding and decoding.")
+     (keywords: conv i/o snow)
+     (license: lgpl/v2.1)
+     (require: fixnum/v1)
+     (require: homovector/v1)
+     (require: string/v1))
+
+## snow-fort (R7RS snow)
 
 http://snow-fort.org
 
