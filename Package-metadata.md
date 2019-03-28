@@ -1,0 +1,50 @@
+Would be nice to specify a standard metadata format for package managers to supply (of course, internally they could use a different format, but a common public format would make a global Scheme package index easy to build).
+
+Examples of package managers' current formats are below.
+
+* License: Akku already uses [SPDX license identifiers](https://spdx.org/licenses/), great! SPDX is becoming the standard for license metadata, used even by Linux kernel and FreeBSD others.
+* Could have author name and email as separate strings for easier parsing. (Are there spam concerns when including email addresses in the package metadata?)
+* Akku lists exported symbols names, awesome.
+* SHA hashes are also good to have nowadays.
+* Overall these look good. Is any information missing?
+* What are `conversion`, `implementation` and `form` in Akku?
+
+snow-fort:
+
+    (package
+      (maintainers "Alex Shinn <alexshinn@gmail.com>")
+      (authors "Alex Shinn <alexshinn@gmail.com>")
+      (version "0.5.7")
+      (license bsd)
+      (library
+        (name
+          (chibi html-parser))
+        (path "chibi/html-parser.sld")
+        (depends
+          (scheme base)
+          (scheme char)
+          (scheme cxr)
+          (scheme write)))
+      (manual "chibi/html-parser.html")
+      (description "A permissive HTML parser supporting scalable streaming with a tree folding interface."))
+
+Akku:
+
+    (package-version (name (chibi html-parser)) (version "0.5.7")
+      (lock
+        ((location
+           (url "http://snow-fort.org/s/gmail.com/alexshinn/chibi/html-parser/0.5.7/chibi-html-parser-0.5.7.tgz"))
+          (content
+            (sha256
+              "509c4b4b79bde75c97b9f18cdf1a0c3f4ffd482b39439775bfdcae9c4dfa2a3a"))))
+      (license ("BSD-3-Clause"))
+      (artifacts
+        (r7rs-library (name (chibi html-parser))
+          (exports make-html-parser html->sxml html-strip) (form 0)
+          (usage ()) (implementation #f)
+          (imports
+            ((scheme base) ())
+            ((scheme char) ())
+            ((scheme cxr) ())
+            ((scheme write) ()))
+          (assets ((path "chibi/html-parser.scm") (conversion #f))))))
