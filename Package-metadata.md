@@ -48,6 +48,10 @@ Does not have a global package index (yet?). Instead, any supported public provi
       
     (package: vyzo depend: ("github.com/vyzo/gerbil-cairo"))
 
+## Guildhall (for Guile)
+
+https://github.com/ijp/guildhall
+
 ## Raven
 
 http://ravensc.com/
