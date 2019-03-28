@@ -36,6 +36,14 @@ https://akkuscm.org/
 
 http://wiki.call-cc.org/chicken-projects/egg-index-5.html
 
+## Gerbil package manager (gxpkg)
+
+https://cons.io/guide/package-manager.html
+
+Does not have a global package index (yet?). Instead, any supported public provider git repo can serve a package.
+      
+    (package: vyzo depend: ("github.com/vyzo/gerbil-cairo"))
+
 ## Raven
 
 http://ravensc.com/
