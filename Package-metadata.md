@@ -9,7 +9,9 @@ Examples of package managers' current formats are below.
 * Overall these look good. Is any information missing?
 * What are `conversion`, `implementation` and `form` in Akku?
 
-Akku:
+## Akku
+
+https://akkuscm.org/
 
     (package-version (name (chibi html-parser)) (version "0.5.7")
       (lock
@@ -30,7 +32,9 @@ Akku:
             ((scheme write) ()))
           (assets ((path "chibi/html-parser.scm") (conversion #f))))))
 
-snow-fort:
+## snow-fort
+
+http://snow-fort.org
 
     (package
       (maintainers "Alex Shinn <alexshinn@gmail.com>")
