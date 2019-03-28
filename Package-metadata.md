@@ -32,6 +32,10 @@ https://akkuscm.org/
             ((scheme write) ()))
           (assets ((path "chibi/html-parser.scm") (conversion #f))))))
 
+## Black Hole (for Gambit)
+
+http://dynamo.iro.umontreal.ca/wiki/index.php/Black_Hole
+
 ## Chicken Eggs
 
 http://wiki.call-cc.org/chicken-projects/egg-index-5.html
@@ -89,3 +93,7 @@ http://snow-fort.org
           (scheme write)))
       (manual "chibi/html-parser.html")
       (description "A permissive HTML parser supporting scalable streaming with a tree folding interface."))
+
+## Spheres (R7RS/Gambit)
+
+http://www.schemespheres.org/spheres | https://github.com/fourthbit/spheres
