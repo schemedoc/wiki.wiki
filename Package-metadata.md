@@ -9,25 +9,6 @@ Examples of package managers' current formats are below.
 * Overall these look good. Is any information missing?
 * What are `conversion`, `implementation` and `form` in Akku?
 
-snow-fort:
-
-    (package
-      (maintainers "Alex Shinn <alexshinn@gmail.com>")
-      (authors "Alex Shinn <alexshinn@gmail.com>")
-      (version "0.5.7")
-      (license bsd)
-      (library
-        (name
-          (chibi html-parser))
-        (path "chibi/html-parser.sld")
-        (depends
-          (scheme base)
-          (scheme char)
-          (scheme cxr)
-          (scheme write)))
-      (manual "chibi/html-parser.html")
-      (description "A permissive HTML parser supporting scalable streaming with a tree folding interface."))
-
 Akku:
 
     (package-version (name (chibi html-parser)) (version "0.5.7")
@@ -48,3 +29,22 @@ Akku:
             ((scheme cxr) ())
             ((scheme write) ()))
           (assets ((path "chibi/html-parser.scm") (conversion #f))))))
+
+snow-fort:
+
+    (package
+      (maintainers "Alex Shinn <alexshinn@gmail.com>")
+      (authors "Alex Shinn <alexshinn@gmail.com>")
+      (version "0.5.7")
+      (license bsd)
+      (library
+        (name
+          (chibi html-parser))
+        (path "chibi/html-parser.sld")
+        (depends
+          (scheme base)
+          (scheme char)
+          (scheme cxr)
+          (scheme write)))
+      (manual "chibi/html-parser.html")
+      (description "A permissive HTML parser supporting scalable streaming with a tree folding interface."))
