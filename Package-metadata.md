@@ -32,6 +32,14 @@ https://akkuscm.org/
             ((scheme write) ()))
           (assets ((path "chibi/html-parser.scm") (conversion #f))))))
 
+## Chicken Eggs
+
+http://wiki.call-cc.org/chicken-projects/egg-index-5.html
+
+## Raven
+
+http://ravensc.com/
+
 ## snow-fort
 
 http://snow-fort.org
