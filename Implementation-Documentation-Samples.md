@@ -13,6 +13,27 @@
     the compiled file is obtained from _sourcefile_
     by replacing the "`.sld`" or "`.sls`" suffix with "`.slfasl`".
 
+### SigScheme
+
+    SRFI-60 Integer as Bits
+    ~~~~~~~~~~~~~~~~~~~~~~~
+    
+    Only following procedures are implemented.
+    
+      - Bitwise Operations
+        * *procedure:* logand n1 ...
+        * *procedure:* bitwise-and n1 ...
+        * *procedure:* logior n1 ...
+        * *procedure:* bitwise-ior n1 ...
+        * *procedure:* logxor n1 ...
+        * *procedure:* bitwise-xor n1 ...
+        * *procedure:* lognot n
+        * *procedure:* bitwise-not n
+        * *procedure:* bitwise-if mask n0 n1
+        * *procedure:* bitwise-merge mask n0 n1
+        * *procedure:* logtest j k
+        * *procedure:* any-bits-set? j k
+
 ## Comments in Scheme source code
 
 ### Mosh
