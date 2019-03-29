@@ -186,6 +186,29 @@
 
 ## Markdown
 
+### Foment
+
+    `(import (foment base))` to use these procedures.
+    
+    procedure: `(make-tracker)`<br>
+    procedure: <tt>(_tracker_)</tt><br>
+    procedure: <tt>(_tracker_ _obj_)</tt><br>
+    procedure: <tt>(_tracker_ _obj_ _ret_)</tt>
+    
+    A new tracker will be returned. A tracker is a procedure which encapsulates a group of objects
+    to be tracked for when the garbage collector moves them during a copying collection and a group
+    of objects which have been moved. Initially, both groups of objects are empty.
+    
+    To add an object to the group of objects being tracked, call the tracker with the object as the
+    only argument. Or call the tracker with the object to be tracked and an object to be returned
+    when the tracked object moves.
+    
+        (define t (make-tracker))
+        (define obj (cons 'a 'b))
+        (define ret (cons (cons 'w 'x) (cons 'y 'z)))
+        (t obj)
+        (t (car ret) ret)
+
 ### Gerbil
 
     ### builtin-type-info
