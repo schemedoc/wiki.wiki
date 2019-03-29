@@ -13,6 +13,44 @@
     the compiled file is obtained from _sourcefile_
     by replacing the "`.sld`" or "`.sls`" suffix with "`.slfasl`".
 
+## DocBook XML
+
+### SISC
+
+    <para>
+      <blockquote>
+        <para>
+          <indexterm><primary>define-values</primary>
+          </indexterm>
+          &syntax;
+          <methodsynopsis language="scheme" id="definevalues">
+            <type>undefined</type>
+            <methodname>define-values</methodname>
+            <methodparam>
+              <parameter>(binding</parameter>
+            </methodparam>
+            <methodparam rep="repeat">
+              <parameter>binding</parameter>
+            </methodparam>
+            <methodparam><parameter>)</parameter>
+            </methodparam>
+            <methodparam>
+              <parameter>expression</parameter>
+            </methodparam>
+          </methodsynopsis>
+          <blockquote>
+            <para>
+              Evaluates the expression in the body, which
+              must return the same number of values as
+              there are binding names.  Each value is then
+              bound (in an undefined order) to each binding
+              name.
+            </para>
+          </blockquote>
+        </para>
+      </blockquote>
+    </para>
+
 ## HTML/XHTML
 
 ### LispMe
