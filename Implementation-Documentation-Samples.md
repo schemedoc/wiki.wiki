@@ -291,6 +291,20 @@
     for each of the division operators, there are three procedures defined as
     follows;
 
+### scsh
+
+    @defproc/nolink[(errno-error [errno integer?] [syscall string?] [data any/c] ...) any]{
+    Raises a Unix error exception for Unix error number @var{errno}. The @var{syscall} and @var{data}
+    arguments are packaged up in the exception packet passed to the exception handler.
+    }
+    
+    @deftogether[(@defform/nolink[(with-errno-handler handler-spec ... body)]
+                  @defproc/nolink[(with-errno-handler* [handler (-> integer? (listof any/c) (values any/c ...))]
+                                                                  [thunk (-> (values any/c ...))])
+                           (values any/c ...)])]{
+    Unix syscalls raise error exceptions by calling @code{errno-error}. Programs can use
+    @code{with-errno-handler*} to establish handlers for these exceptions.
+
 ## TeX/LaTeX
 
 ### Chez
