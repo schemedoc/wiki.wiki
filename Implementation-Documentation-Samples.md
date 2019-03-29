@@ -13,6 +13,27 @@
     the compiled file is obtained from _sourcefile_
     by replacing the "`.sld`" or "`.sls`" suffix with "`.slfasl`".
 
+## HTML/XHTML
+
+### LispMe
+
+    <h2><a name="desc_quotient">quotient</a></h2>
+    <tt>quotient</tt> divides two integers ignoring the remainder.<p>
+    <table border>
+    <tr> <td><b>Category</b></td>
+         <td>Primitive procedure</td>
+    <tr> <td><b>Format</b></td>
+         <td><tt>(quotient <i>int<sub>1</sub> int<sub>2</sub></i>)</tt></td>
+    <tr> <td><b>Parameters</b></td>
+         <td> <table>
+           <tr><td><tt><i>int<sub>1</sub></i></tt></td><td>an integer
+           <tr><td><tt><i>int<sub>2</sub></i></tt></td><td>an integer
+         </table> </td>
+    <tr> <td><b>Description</b></td>
+         <td><tt>quotient</tt> divides two integer numbers truncating
+         the result to an integer. Division by zero is an
+         <a href="lm_err.htm#err_div_by_zero">error</a>.</td>
+
 ## Markdown
 
 ### Gerbil
