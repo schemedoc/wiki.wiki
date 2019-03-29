@@ -214,6 +214,18 @@
 
 ## TeX/LaTeX
 
+### Chez
+
+    \entryheader
+    \formdef{fxquotient}{\categoryprocedure}{(fxquotient \var{fixnum_1} \var{fixnum_2} \dots)}
+    \returns see explanation
+    \listlibraries
+    \endentryheader
+    
+    \noindent
+    \scheme{fxquotient} is identical to \scheme{fx/}.
+    See the description of \scheme{fx/} above.
+
 ### Ikarus
 
     \idxlabeldefun{set-port-mode"!}{set-port-mode"!}{set-port-mode-bang}{set-port-mode!}{procedure}
