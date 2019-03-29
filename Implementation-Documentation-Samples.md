@@ -314,6 +314,21 @@
     Return the property of @var{proc} with name @var{key}.
     @end deffn
 
+### Kawa
+
+    @deffn Procedure domterm-load-stylesheet stylesheet [name]
+    The string @var{stylesheet} should be a literal CSS stylesheet
+    which is downloaded into the current DomTerm console.
+    The new stylesheet is given the attribute @code{name=@var{name}},
+    where @var{name} defaults to @code{"Kawa"}.  If there is an
+    existing stylesheey whose @code{name} attribute is @var{name},
+    it is replaced.
+    In this example we change the background color to light gray:
+    @example
+    (domterm-load-stylesheet "div.domterm @{ background-color: lightgray@}")
+    @end example
+    @end deffn
+
 ### SCM
 
     @deffn {procedure} wait-for-input x
