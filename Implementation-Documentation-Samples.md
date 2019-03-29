@@ -237,6 +237,41 @@
     (defclass (builtin-type-info generic-type-info) (runtime-identifier))
     ```
 
+### Vonuvoli
+
+    <a id='definition__r7rs__string_3d_3f'></a>
+    
+    # `string=?` -- `r7rs` Definition
+    
+    
+    <a id='definition__r7rs__string_3d_3f__kind'></a>
+    
+    #### Kind
+    
+    `comparator`;
+    
+    
+    <a id='definition__r7rs__string_3d_3f__procedure-signature'></a>
+    
+    #### Procedure signature
+    
+    Procedure variants:
+     * `((string) -> (true))`
+       * input: a value of type [`string`](../../r7rs/types/string.md#type__r7rs__string);
+       * output: a value of type [`true`](../../r7rs/types/true.md#type__r7rs__true);
+     * `((string ...) -> (boolean))`
+       * inputs:
+         * a value of type [`string`](../../r7rs/types/string.md#type__r7rs__string);
+         * `...` (i.e. variadic);
+       * output: a value of type [`boolean`](../../r7rs/types/boolean.md#type__r7rs__boolean);
+    
+    
+    <a id='definition__r7rs__string_3d_3f__exports'></a>
+    
+    #### Exports
+    
+     * [`scheme:base`](../../r7rs/exports/scheme_3a_base.md#export__r7rs__scheme_3a_base) -- `(scheme base)`;
+
 ## Scribe/Scribble
 
 ### Sagittarius
