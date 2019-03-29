@@ -485,6 +485,42 @@
     .Ix "substring primitive"
     \f2\%substring\fP primitive of Elk.
 
+### STk
+
+    .SH "IMAGE PROCEDURE"
+    .PP
+    When a bitmap image is created, Tk also creates a new procedure
+    whose name is the same as the image.
+    This procedure may be used to invoke various operations
+    on the image.
+    It has the following general form:
+    .CS
+    (\fIimageName option \fR?\fIarg arg ...\fR?)
+    .CE
+    \fIOption\fR and the \fIarg\fRs
+    determine the exact behavior of the procedure.  The following
+    procedures are possible for bitmap images:
+    .TP
+    (\fIimageName \fBcget\fR \fIoption\fR)
+    Returns the current value of the configuration option given
+    by \fIoption\fR.
+    \fIOption\fR may have any of the values accepted by the
+    \fBimage create bitmap\fR procedure.
+    .TP
+    (\fIimageName \fBconfigure\fR ?\fIoption\fR? ?\fIvalue option value ...\fR?)
+    Query or modify the configuration options for the image.
+    If no \fIoption\fR is specified, returns a list describing all of
+    the available options for \fIimageName\fR (see \fBTk_ConfigureInfo\fR for
+    information on the format of this list).  If \fIoption\fR is specified
+    with no \fIvalue\fR, then the procedure returns a list describing the
+    one named option (this list will be identical to the corresponding
+    sublist of the value returned if no \fIoption\fR is specified).  If
+    one or more \fIoption\-value\fR pairs are specified, then the procedure
+    modifies the given option(s) to have the given value(s);  in
+    this case the procedure returns an empty string.
+    \fIOption\fR may have any of the values accepted by the
+    \fBimage create bitmap\fR procedure.
+
 ## Wikitext
 
 ### Chicken
