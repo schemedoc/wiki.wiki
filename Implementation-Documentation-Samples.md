@@ -415,6 +415,15 @@
     @end example
     @end deffn
 
+### MIT Scheme
+
+    @deffn procedure simple-command-line-parser keyword thunk [help]
+    Defines @var{keyword} to be a simple command-line option.  When this
+    keyword is seen on the command line, it causes @var{thunk} to be
+    executed.  @var{Help}, when provided, should be a string describing
+    the option in the @command{--help} output.
+    @end deffn
+
 ### SCM
 
     @deffn {procedure} wait-for-input x
