@@ -230,6 +230,22 @@
 
 ## Texinfo
 
+### Bigloo
+
+    @deffn {procedure} quotient  n1 n2
+    @deffnx {procedure} remainder  n1 n2
+    @deffnx {procedure} modulo  n1 n2
+
+    These procedures implement number-theoretic (integer)
+    division.  @var{n2} should be non-zero.  All three procedures
+    return integers.  If @var{n1}/@var{n2} is an integer:
+
+    @smalllisp
+        (quotient @var{n1} @var{n2})                   @result{} @var{n1}/@var{n2}
+        (remainder @var{n1} @var{n2})                  @result{} 0
+        (modulo @var{n1} @var{n2})                     @result{} 0
+    @end smalllisp
+
 ### Gambit
 
     @deffn procedure compile-file @var{file} @r{[}@code{options:} @var{options}@r{]} @r{[}@code{output:} @var{output}@r{]} @r{[}@code{module-name:} @var{module-name}@r{]} @r{[}@code{linker-name:} @var{linker-name}@r{]} @r{[}@code{expression:} @var{expression}@r{]} @r{[}@code{cc-options:} @var{cc-options}@r{]} @r{[}@code{ld-options-prelude:} @var{ld-options-prelude}@r{]} @r{[}@code{ld-options:} @var{ld-options}@r{]}
