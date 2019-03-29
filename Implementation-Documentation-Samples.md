@@ -24,6 +24,8 @@
 
 ## TeX/LaTeX
 
+### Ikarus
+
     \idxlabeldefun{set-port-mode"!}{set-port-mode"!}{set-port-mode-bang}{set-port-mode!}{procedure}
     %\defun{set-port-mode!}{procedure}
     %\index{set-port-mode@\texttt{set-port-mode"!}}
