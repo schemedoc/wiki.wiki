@@ -22,6 +22,20 @@
     (defclass (builtin-type-info generic-type-info) (runtime-identifier))
     ```
 
+## TeX/LaTeX
+
+    \idxlabeldefun{set-port-mode"!}{set-port-mode"!}{set-port-mode-bang}{set-port-mode!}{procedure}
+    %\defun{set-port-mode!}{procedure}
+    %\index{set-port-mode@\texttt{set-port-mode"!}}
+    \texttt{(set-port-mode!\ ip mode)} 
+    
+    The \texttt{set-port-mode!} procedure modifies the lexical syntax
+    accepted by subsequent calls to \texttt{read} on the input port.
+    The mode is a symbol which should be one of \texttt{r6rs-mode} or
+    \texttt{ikarus-mode}.  The effect of setting the port mode is
+    similar to that of reading the \texttt{\#!r6rs} or \texttt{\#ikarus}
+    from that port.
+
 ## Texinfo
 
 ### Gambit
