@@ -103,6 +103,25 @@
     (defclass (builtin-type-info generic-type-info) (runtime-identifier))
     ```
 
+## Scribe/Scribble
+
+### Sagittarius
+
+    @define[Function]{@name{floor/} @args{n1 n2}}
+    @define[Function]{@name{floor-quotient} @args{n1 n2}}
+    @define[Function]{@name{floor-remainder} @args{n1 n2}}
+    @define[Function]{@name{truncate/} @args{n1 n2}}
+    @define[Function]{@name{truncate-quotient} @args{n1 n2}}
+    @define[Function]{@name{truncate-remainder} @args{n1 n2}}
+    @desc{These procedures implement number-theoretic (integer) division.
+    It is an error if @var{n2} is zero.
+    
+    The procedure ending @code{/} returns two integers; the other procedures
+    return an integer. All the procedures compute a quotient @var{nq} and
+    remainder @var{nr} such that @code{@var{n1} = @var{n2}*@var{nq} + @var{nr}}.
+    for each of the division operators, there are three procedures defined as
+    follows;
+
 ## TeX/LaTeX
 
 ### Ikarus
