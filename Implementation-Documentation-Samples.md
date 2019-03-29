@@ -34,6 +34,36 @@
         * *procedure:* logtest j k
         * *procedure:* any-bits-set? j k
 
+## Comments in C source code
+
+### STklos
+
+    /*
+    <doc EXT hash-table-ref
+     * (hash-table-ref hash key)
+     * (hash-table-ref hash key thunk)
+     *
+     * Returns the value associated with |key| in the given |hash| table. If no
+     * value has been associated with |key| in |hash|, the specified |thunk| is
+     * called and its value is returned; otherwise an error is raised.
+     * @lisp
+     * (define h1 (make-hash-table))
+     * (hash-table-set! h1 'foo (list 1 2 3))
+     * (hash-table-ref  h1 'foo)                 =>  (1 2 3)
+     * (hash-table-ref  h1 'bar
+                           (lambda () 'absent))  =>  absent
+     * (hash-table-ref  h1 'bar)                 =>  error
+     * (hash-table-set! h1 '(a b c) 'present)
+     * (hash-table-ref  h1 '(a b c)
+                            (lambda () 'absent)) => absent
+     *
+     * (define h2 (make-hash-table equal?))
+     * (hash-table-set! h2 '(a b c) 'present)
+     * (hash-table-ref  h2 '(a b c))             => present
+     * @end lisp
+    doc>
+    */
+
 ## Comments in Scheme source code
 
 ### Mosh
