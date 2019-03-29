@@ -72,6 +72,28 @@
          the result to an integer. Division by zero is an
          <a href="lm_err.htm#err_div_by_zero">error</a>.</td>
 
+### Ypsilon
+
+    <tr>
+      <td class="subject_td" nowrap>
+        <span class="subject_identifier"><a href="#lookup-shared-object">lookup-shared-object</a></span>
+      </td>
+      <td class="subject_td">
+        Returns an address corresponding to a symbol name in a shared object
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <span class="exports_identifier"><a href="http://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_idx_442">complex?</a></span>
+      </td>
+      <td>
+        <span class="exports_identifier">
+          <a href="#rnrs">(rnrs)</a>
+          <a href="#rnrs.base">(rnrs base)</a>
+        </span>
+      </td>
+    </tr>
+
 ## Markdown
 
 ### Gerbil
