@@ -333,6 +333,22 @@
     similar to that of reading the \texttt{\#!r6rs} or \texttt{\#ikarus}
     from that port.
 
+### Scheme48
+
+    \begin{protos}
+    \proto{process-id?}{ x}{boolean}
+    \proto{process-id=?}{ process-id0 process-id1}{boolean}
+    \proto{process-id->integer}{ process-id}{integer}
+    \proto{integer->process-id}{ integer}{process-id}
+    \end{protos}
+    \noindent
+    %A \cvar{process-id} is a  around the actual integer id.
+    \code{Process-id?} is a predicate for process-ids,
+    \code{process-id=?} compares two to see if they are the same,
+     and \code{process-id-uid} returns the actual Unix id.
+    \code{Process-id->integer} and \code{integer->process-id}
+     convert process ids to and from integers.
+
 ## Texinfo
 
 ### Bigloo
