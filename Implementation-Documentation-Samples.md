@@ -13,6 +13,36 @@
     the compiled file is obtained from _sourcefile_
     by replacing the "`.sld`" or "`.sls`" suffix with "`.slfasl`".
 
+## Comments in Scheme source code
+
+### Mosh
+
+    #|
+        Function: make-client-socket
+  
+        Returns a client socket connected to an Internet address.
+  
+        The Internet address is identified by node and service. make-client-socket uses getaddrinfo(3) to look up it.
+  
+        The arguments node, service, ai-family, ai-socktype, ai-flags, and ai-protocol will be passed to getaddrinfo(3) as a correspondent parameter.Refer to getaddrinfo(3) manual page for details
+  
+        Prototype:
+        > (make-client-socket node service . options)
+  
+        Parameters:
+  
+          node - a network address. (examples: "www.w3.org", "localhost", "128.30.52.45")
+          service - a network service. (examples: "http", "ssh", "80", "22")
+          ai-family(optional) - an address family specifier. <AF_INET> (default), <AF_INET6> or <AF_UNSPEC>.
+          ai-socktype(optional) - a socket type specifier. <SOCK_STREAM> (default) or <SOCK_DGRAM>.
+          ai-flags - an additional options specifier. <AI_ADDRCONFIG>, <AI_ALL>, <AI_CANONNAME>, <AI_NUMERICHOST>, <AI_NUMERICSERV>, <AI_PASSIVE>, <AI_V4MAPPED> or 0(default).
+          ai-protocol - a protocol specifier. <IPPROTO_TCP>, <IPPROTO_UDP>, <IPPROTO_RAW> or 0(default).
+  
+        Returns:
+  
+          client socket.
+    |#
+
 ## DocBook XML
 
 ### SISC
