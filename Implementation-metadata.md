@@ -23,8 +23,8 @@ Example of the proposed metadata format using partial data for Chibi Scheme:
       "releases": [
         {
           "version": "0.8.0",
-          "source_download_url": "http://synthcode.com/scheme/chibi/chibi-scheme-0.8.0.tgz",
-          "source_download_sha1": "7ce5f6609e7a84cefaf4f7596de3770b8db4ac00",
+          "source_archive_url": "http://synthcode.com/scheme/chibi/chibi-scheme-0.8.0.tgz",
+          "source_archive_sha1": "7ce5f6609e7a84cefaf4f7596de3770b8db4ac00",
           "srfi_implemented": [1, 2, 6, 8, 9]
         }
       ]
