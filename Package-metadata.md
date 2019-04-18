@@ -8,6 +8,7 @@ Examples of package managers' current formats are below.
 * SHA hashes are also good to have nowadays.
 * Overall these look good. Is any information missing?
 * What are `conversion`, `implementation` and `form` in Akku?
+  *The conversion field specifies if e.g. case-folding is needed; implementation says that the file is specific to a particular Scheme implementation; and form is support for multi-form files, files with multiple libraries in the same file -weinholt*
 
 ## Akku
 
