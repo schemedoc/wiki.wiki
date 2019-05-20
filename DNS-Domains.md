@@ -16,7 +16,8 @@ These are the Scheme-related domains currently registered:
 * scheme.ru (unknown)
 * scheme.de (registered but for sale)
 * scheme.it (registered but for sale)
-* scheme.jp (Hikawa Minoru / Scheme Co., Ltd Tokyo)
+* scheme.jp (Hikawa Minoru of Scheme Co., Ltd Tokyo)
+* scheme.us (Scheme Glass Concept)
 
 Not registered:
 
