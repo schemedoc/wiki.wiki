@@ -1,6 +1,6 @@
 This is the status of all Scheme-related domains known to us.
 
-Registered generic top-level domains:
+Registered generic top-level domains with the name `scheme`:
 
 * scheme.com (Kent Dybvig of Chez)
 * scheme.net (registered but for sale)
