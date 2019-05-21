@@ -19,6 +19,7 @@ Registered country code top-level domains:
 * scheme.dk (Jens Axel Søgaard)
 * scheme.es (unknown)
 * scheme.eu (unknown)
+* scheme.fi (Lassi)
 * scheme.fr (unknown)
 * scheme.it (registered but for sale)
 * scheme.jp (Hikawa Minoru of Scheme Co., Ltd Tokyo)
@@ -31,4 +32,3 @@ Not registered:
 
 * scheme.be
 * scheme.ee
-* scheme.fi
