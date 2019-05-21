@@ -4,14 +4,14 @@ Registered generic top-level domains:
 
 * scheme.com (Kent Dybvig of Chez)
 * scheme.net (registered but for sale)
-* scheme.org (Matthew and Shriram of PLT)
+* scheme.org (Matthew Flatt and Shriram Krishnamurthi of PLT)
 
 Registered generic top-level domains with a name other than `scheme`:
 
 * scheme-lang.com (Amirouche)
 * scheme-lang.org (Arthur)
 * schemelang.org (Arthur)
-* schemers.org (Matthew Flatt and Shriram Krishnamurthi of PLT)
+* schemers.org (Matthew and Shriram of PLT)
 
 Registered country code top-level domains:
 
