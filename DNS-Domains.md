@@ -15,6 +15,7 @@ Registered generic top-level domains with a name other than `scheme`:
 
 Registered country code top-level domains:
 
+* scheme.com.au (registered but site gives 404)
 * scheme.de (registered but for sale)
 * scheme.dk (Jens Axel Søgaard)
 * scheme.es (unknown)
@@ -26,9 +27,12 @@ Registered country code top-level domains:
 * scheme.no (unknown)
 * scheme.ru (unknown)
 * scheme.se (unknown)
+* scheme.co.uk (registered but for sale)
+* scheme.org.uk (registered but no DNS record)
 * scheme.us (Scheme Glass Concept)
 
 Not registered:
 
+* scheme.org.au
 * scheme.be
 * scheme.ee
