@@ -24,7 +24,7 @@ Registered country code top-level domains:
 * scheme.fr (unknown)
 * scheme.it (registered but for sale)
 * scheme.jp (Hikawa Minoru of Scheme Co., Ltd Tokyo)
-* scheme.no (unknown)
+* scheme.no (Roger Antonsen)
 * scheme.ru (unknown)
 * scheme.se (unknown)
 * scheme.co.uk (registered but for sale)
