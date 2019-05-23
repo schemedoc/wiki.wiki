@@ -13,6 +13,9 @@ Registered generic top-level domains with a name other than `scheme`:
 * schemelang.org (Arthur)
 * schemers.org (Matthew and Shriram of PLT)
 * scheme-reports.org ([Scheme Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
+* r6rs.org (Alan Bawden)
+* r7rs.org (Scheme Steering Committee)
+* r8rs.org (unknown, blank DNS record)
 
 Registered country code top-level domains:
 
@@ -37,3 +40,5 @@ Not registered:
 * scheme.org.au
 * scheme.be
 * scheme.ee
+* r5rs.org
+* r9rs.org
