@@ -11,11 +11,13 @@ Registered generic top-level domains with the name `scheme`:
 
 Registered generic top-level domains with a name other than `scheme`:
 
+* practical-scheme.net (Shiro)
 * scheme-lang.com (Amirouche)
 * scheme-lang.org (Arthur)
 * schemelang.org (Arthur)
 * schemers.org (Matthew and Shriram of PLT)
 * scheme-reports.org ([Scheme Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
+* schemewiki.org (unknown)
 * r6rs.org (Alan Bawden)
 * r7rs.org (Scheme Steering Committee)
 * r8rs.org (unknown, blank DNS record)
