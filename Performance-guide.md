@@ -1,6 +1,6 @@
 [Beginnings of a guide on writing speed/space-efficient Scheme code.]
 
-=== Inline procedures
+## Inline procedures
 
 Advanced Scheme compilers can remove unnecessary procedure calls by automatically inlining the body of the callee into the caller.
 
@@ -8,11 +8,11 @@ Chez Scheme, Ikarus and Loko Scheme implement a particular inlining algorithm kn
 
 The Gambit Scheme compiler (`gsc`) inlines lambdas. The optimized code can be viewed by running `gsc -expansion inlining.scm`.
 
-=== Numerical code
+## Numerical code
 
 R6RS has standard procedures for performing arithmetic only on fixnums (fixed-width integers that fit in a CPU register).
 
-=== Lists and vectors
+## Lists and vectors
 
 Lists have O(n) lookup time, vectors have O(1).
 
@@ -20,6 +20,6 @@ Lists have O(1) cons time, vectors have O(n).
 
 Reversing a list destructively is not always faster than a non-destructive `reverse`.
 
-=== Strings and ports
+## Strings and ports
 
 The string representation used by a particular Scheme implementation impacts whether `string-ref` or string ports are a faster way to loop over the characters in a string.
