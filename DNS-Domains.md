@@ -21,7 +21,7 @@ Registered generic top-level domains with a name other than `scheme`:
 * schemewiki.org (unknown)
 * r6rs.org (Alan Bawden)
 * r7rs.org (Scheme Steering Committee)
-* r8rs.org (unknown, blank DNS record)
+* r8rs.org (Arthur)
 
 Registered country code top-level domains:
 
