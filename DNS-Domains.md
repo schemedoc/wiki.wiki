@@ -37,7 +37,7 @@ Registered country code top-level domains:
 * scheme.me (registered but for sale)
 * scheme.no (Roger Antonsen)
 * scheme.ru (unknown)
-* scheme.se (unknown)
+* scheme.se (A. Stein)
 * scheme.co.uk (registered but for sale)
 * scheme.org.uk (registered but no DNS record)
 * scheme.us (Scheme Glass Concept)
