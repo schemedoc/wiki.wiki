@@ -4,7 +4,7 @@ Registered generic top-level domains with the name `scheme`:
 
 * scheme.com (Kent Dybvig of Chez)
 * scheme.net (registered but for sale)
-* scheme.org (Matthew Flatt and Shriram Krishnamurthi of PLT)
+* scheme.org (Magnus)
 
 * scheme.fail (Göran)
 * scheme.wiki (Arthur)
