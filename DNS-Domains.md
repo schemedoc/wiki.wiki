@@ -2,7 +2,7 @@ This is the status of all Scheme-related domains known to us.
 
 Registered generic top-level domains with the name `scheme`:
 
-* scheme.com (Kent Dybvig of Chez)
+* scheme.com (Kent of Chez Scheme)
 * scheme.net (registered but for sale)
 * scheme.org (Magnus)
 
@@ -21,25 +21,26 @@ Registered generic top-level domains with a name other than `scheme`:
 * schemers.ca (HW, a friend of Arthur)
 * scheme-reports.org ([Scheme Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
 * schemewiki.org (unknown)
-* r6rs.org (Alan Bawden)
+* r6rs.org (A. Bawden)
 * r7rs.org (Scheme Steering Committee)
 * r8rs.org (Arthur)
 
 Registered country code top-level domains:
 
 * scheme.com.au (registered but site gives 404)
+* scheme.ca (parked)
 * scheme.ch (parked)
 * scheme.de (registered but for sale)
-* scheme.dk (Jens Axel Søgaard)
+* scheme.dk (Jens Axel)
 * scheme.es (unknown)
 * scheme.eu (unknown)
 * scheme.fi (Lassi)
 * scheme.fr (unknown)
 * scheme.it (registered but for sale)
-* scheme.jp (Hikawa Minoru of Scheme Co., Ltd Tokyo)
+* scheme.jp (H. Minoru of Scheme Co., Ltd Tokyo)
 * scheme.me (registered but for sale)
 * scheme.no (Roger Antonsen)
-* scheme.rs (registered to a schemer)
+* scheme.rs (was registered to a schemer, but let expire)
 * scheme.ru (unknown)
 * scheme.se (A. Stein)
 * scheme.co.uk (registered but for sale)
