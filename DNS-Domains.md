@@ -43,7 +43,7 @@ Registered country code top-level domains:
 * scheme.jp (H. Minoru of Scheme Co., Ltd Tokyo)
 * scheme.me (registered but for sale)
 * scheme.nl (parked)
-* scheme.no (Roger Antonsen)
+* scheme.no (R. Antonsen)
 * scheme.rs (was registered to a schemer, but let expire)
 * scheme.ru (unknown)
 * scheme.se (A. Stein)
