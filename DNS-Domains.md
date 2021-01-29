@@ -11,9 +11,9 @@ Registered generic top-level domains with the name `scheme`:
 
 Registered generic top-level domains with a name other than `scheme`:
 
-* gambitscheme.org (Marc from Gambit)
-* mit-scheme.org (Chris from MIT Scheme)
-* practical-scheme.net (Shiro from Gauche)
+* gambitscheme.org (Marc of Gambit Scheme)
+* mit-scheme.org (Chris of MIT Scheme)
+* practical-scheme.net (Shiro of Gauche)
 * sche.me (parked)
 * scheme-lang.com (Amirouche)
 * scheme-lang.org (Arthur)
