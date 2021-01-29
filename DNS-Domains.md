@@ -30,7 +30,7 @@ Registered generic top-level domains with a name other than `scheme`:
 Registered country code top-level domains:
 
 * scheme.com.au (registered but site gives 404)
-* scheme.be (registered but for sale by NetTalk)
+* scheme.be (registered but for sale)
 * scheme.ca (parked)
 * scheme.ch (parked)
 * scheme.de (registered but for sale)
