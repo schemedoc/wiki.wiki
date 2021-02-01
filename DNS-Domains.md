@@ -13,7 +13,9 @@ Registered generic top-level domains with a name other than `scheme`:
 
 * biwascheme.org (Y. Hara)
 * gambitscheme.org (Marc of Gambit Scheme)
+* ikarus-scheme.org (Abdulaziz of Ikarus)
 * jazzscheme.org (Guillaume of JazzScheme)
+* microscheme.org
 * mit-scheme.org (Chris of MIT Scheme)
 * practical-scheme.net (Shiro of Gauche)
 * sche.me (parked)
@@ -25,6 +27,7 @@ Registered generic top-level domains with a name other than `scheme`:
 * schemers.ca (HW, a friend of Arthur)
 * scheme-reports.org ([Scheme Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
 * schemewiki.org (unknown)
+* sisc-scheme.org
 * r6rs.org (A. Bawden)
 * r7rs.org (Scheme Steering Committee)
 * r8rs.org (Arthur)
