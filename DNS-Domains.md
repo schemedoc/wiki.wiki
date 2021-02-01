@@ -13,6 +13,7 @@ Registered generic top-level domains with a name other than `scheme`:
 
 * biwascheme.org (Y. Hara)
 * gambitscheme.org (Marc of Gambit Scheme)
+* jazzscheme.org (Guillaume of JazzScheme)
 * mit-scheme.org (Chris of MIT Scheme)
 * practical-scheme.net (Shiro of Gauche)
 * sche.me (parked)
