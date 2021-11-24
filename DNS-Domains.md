@@ -51,7 +51,7 @@ Registered country code top-level domains:
 * scheme.nl (parked)
 * scheme.no (R. Antonsen)
 * scheme.org.pl (J. Jankiewicz)
-* scheme.rs (was registered to a schemer, but let expire)
+* scheme.rs (Amirouche)
 * scheme.ru (unknown)
 * scheme.se (A. Stein)
 * scheme.co.uk (registered but for sale)
