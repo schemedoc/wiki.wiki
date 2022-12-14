@@ -7,6 +7,7 @@ Registered generic top-level domains with the name `scheme`:
 * scheme.org (Magnus)
 
 * scheme.fail (Göran)
+* scheme.social (Arthur)
 * scheme.wiki (Arthur)
 
 Registered generic top-level domains with a name other than `scheme`:
