@@ -24,7 +24,7 @@ Registered generic top-level domains with a name other than `scheme`:
 * scheme-lang.org (Arthur)
 * schemelang.org (Arthur)
 * schemers.net (HW, a friend of Arthur)
-* schemers.org (Shriram and Matthew of PLT)
+* schemers.org (Arthur)
 * schemers.ca (HW, a friend of Arthur)
 * scheme-reports.org ([Scheme Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
 * schemewiki.org (Anton?)
