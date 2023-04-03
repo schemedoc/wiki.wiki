@@ -26,12 +26,12 @@ Registered generic top-level domains with a name other than `scheme`:
 * schemers.net (HW, a friend of Arthur)
 * schemers.org (Arthur)
 * schemers.ca (HW, a friend of Arthur)
-* scheme-reports.org ([Scheme Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
+* scheme-reports.org ([Scheme Language Steering Committee](http://scheme-reports.org/2009/announcement.html), US)
 * schemewiki.org (Anton?)
 * scsh.net
 * sisc-scheme.org
-* r6rs.org (A. Bawden)
-* r7rs.org (Scheme Steering Committee)
+* r6rs.org (Scheme Language Steering Committee)
+* r7rs.org (Scheme Language Steering Committee)
 * r8rs.org (Arthur)
 
 Registered country code top-level domains:
