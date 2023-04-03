@@ -33,6 +33,7 @@ Registered generic top-level domains with a name other than `scheme`:
 * r6rs.org (Scheme Language Steering Committee)
 * r7rs.org (Scheme Language Steering Committee)
 * r8rs.org (Arthur)
+* s48.org (Mike Sperber and Richard Kelsey)
 
 Registered country code top-level domains:
 
